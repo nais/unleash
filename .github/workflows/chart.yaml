@@ -300,9 +300,7 @@ jobs:
           targets: |
             [
               { "target": { "kind": "management", "tenant": "ci-nais" }, "wait": true },
-              { "target": { "kind": "management", "tenant": "dev-nais" } },
-              { "target": { "kind": "management", "tenant": "atil" } },
-              { "target": { "kind": "management", "tenant": "nav" } }
+              { "target": { "kind": "management" } }
             ]
 
   git-tag:
